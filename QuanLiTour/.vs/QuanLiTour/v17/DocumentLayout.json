@@ -1,0 +1,986 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\baocaovathongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\baocaovathongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|c:\\users\\lpn31\\computer\\hkii-n\u0103m 3\\net\\net_gk\\.net_midterm\\quanlitour\\gui\\baocaovathongke.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\baocaovathongke.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dal\\baocaothongkedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\baocaothongkedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|c:\\users\\lpn31\\computer\\hkii-n\u0103m 3\\net\\net_gk\\.net_midterm\\quanlitour\\gui\\baocaovathongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\baocaovathongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|c:\\users\\lpn31\\computer\\hkii-n\u0103m 3\\net\\net_gk\\.net_midterm\\quanlitour\\gui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\bll\\baocaothongkebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|solutionrelative:bll\\baocaothongkebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|c:\\users\\lpn31\\computer\\hkii-n\u0103m 3\\net\\net_gk\\.net_midterm\\quanlitour\\gui\\suadondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\suadondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\chitietdondatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\chitietdondatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\dondattourdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\dondattourdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\bll\\dondattourbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|solutionrelative:bll\\dondattourbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\xemchitietdondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\xemchitietdondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\suatour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\suatour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\themdondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\themdondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\themdondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\themdondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dal\\dondattourdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\dondattourdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dal\\tourdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\tourdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\bll\\taikhoanbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|solutionrelative:bll\\taikhoanbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\bll\\tourbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|solutionrelative:bll\\tourbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\quanlidondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\quanlidondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\quanlidondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\quanlidondattour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\quanlilichtrinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\quanlilichtrinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\taikhoandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\taikhoandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\quyendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\quyendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\tourdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\tourdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dal\\taikhoandal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\taikhoandal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\quanlitourdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\quanlitourdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\quanlitourdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\quanlitourdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\quanlikh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\quanlikh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\quanlikh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\quanlikh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\dondattoursearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\dondattoursearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\bll\\khachhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|solutionrelative:bll\\khachhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\suatour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\suatour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dal\\nhansudal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\nhansudal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\suakh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\suakh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\bll\\lichtrinhbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|solutionrelative:bll\\lichtrinhbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\dangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\dangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\themkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\themkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\themkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\themkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\themkh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\themkh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\suakh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\suakh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\suakh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\suakh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\khachhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\khachhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\taikhoan_quyendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\taikhoan_quyendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\nhansudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\nhansudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dal\\dbconnectionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\dbconnectionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\bll\\nhansubll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|solutionrelative:bll\\nhansubll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\dangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\dangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\dangki.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\dangki.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dal\\lichtrinhdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\lichtrinhdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\dangki.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\dangki.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\dangnhap.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\dangnhap.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\dangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\dangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\themlichtrinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\themlichtrinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\dto\\lichtrinhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9270C4E8-F99D-4E68-B068-BC82EAEE5BCE}|DTO\\DTO.csproj|solutionrelative:dto\\lichtrinhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\bll\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9A2169AF-B7EE-4496-992C-E2C8B9C7FE52}|BLL\\BLL.csproj|solutionrelative:bll\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\gui\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 43,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaoCaovaThongKe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\BaoCaovaThongKe.cs",
+              "RelativeDocumentMoniker": "GUI\\BaoCaovaThongKe.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\BaoCaovaThongKe.cs [Design]",
+              "RelativeToolTip": "GUI\\BaoCaovaThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:15:55.553Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaoCaovaThongKe.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\BaoCaovaThongKe.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\BaoCaovaThongKe.Designer.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\BaoCaovaThongKe.Designer.cs",
+              "RelativeToolTip": "GUI\\BaoCaovaThongKe.Designer.cs",
+              "ViewState": "AQIAAIUBAAAAAAAAAAAAAIIBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T15:02:58.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaoCaoThongKeDAL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\BaoCaoThongKeDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\BaoCaoThongKeDAL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\BaoCaoThongKeDAL.cs",
+              "RelativeToolTip": "DAL\\BaoCaoThongKeDAL.cs",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAswKEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:47:13.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaoCaovaThongKe.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\BaoCaovaThongKe.cs",
+              "RelativeDocumentMoniker": "GUI\\BaoCaovaThongKe.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\BaoCaovaThongKe.cs",
+              "RelativeToolTip": "GUI\\BaoCaovaThongKe.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAqwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T15:31:19.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\App.config",
+              "RelativeDocumentMoniker": "GUI\\App.config",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\App.config",
+              "RelativeToolTip": "GUI\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-30T15:27:16.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SuaDonDatTour.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaDonDatTour.cs",
+              "RelativeDocumentMoniker": "GUI\\SuaDonDatTour.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaDonDatTour.cs [Design]",
+              "RelativeToolTip": "GUI\\SuaDonDatTour.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T08:27:20.321Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonDatTourBLL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\DonDatTourBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\DonDatTourBLL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\DonDatTourBLL.cs",
+              "RelativeToolTip": "BLL\\DonDatTourBLL.cs",
+              "ViewState": "AQIAAFQAAAAAAAAAAAAgwBgAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:04:19.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "XemChiTietDonDatTour.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\XemChiTietDonDatTour.cs",
+              "RelativeDocumentMoniker": "GUI\\XemChiTietDonDatTour.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\XemChiTietDonDatTour.cs [Design]*",
+              "RelativeToolTip": "GUI\\XemChiTietDonDatTour.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T08:55:34.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BaoCaoThongKeBLL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\BaoCaoThongKeBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\BaoCaoThongKeBLL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\BaoCaoThongKeBLL.cs",
+              "RelativeToolTip": "BLL\\BaoCaoThongKeBLL.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAQwA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:47:01.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonDatTourDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\DonDatTourDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\DonDatTourDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\DonDatTourDTO.cs*",
+              "RelativeToolTip": "DTO\\DonDatTourDTO.cs*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T08:55:48.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChiTietDonDatDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\ChiTietDonDatDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ChiTietDonDatDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\ChiTietDonDatDTO.cs",
+              "RelativeToolTip": "DTO\\ChiTietDonDatDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T08:55:49.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SuaTour.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaTour.cs",
+              "RelativeDocumentMoniker": "GUI\\SuaTour.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaTour.cs [Design]",
+              "RelativeToolTip": "GUI\\SuaTour.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:04:10.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DonDatTourDAL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\DonDatTourDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\DonDatTourDAL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\DonDatTourDAL.cs",
+              "RelativeToolTip": "DAL\\DonDatTourDAL.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAAAEkAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:47:20.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ThemDonDatTour.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemDonDatTour.cs",
+              "RelativeDocumentMoniker": "GUI\\ThemDonDatTour.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemDonDatTour.cs",
+              "RelativeToolTip": "GUI\\ThemDonDatTour.cs",
+              "ViewState": "AQIAAGkAAAAAAAAAAAAkwFoBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T01:37:32.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TaiKhoanBLL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\TaiKhoanBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\TaiKhoanBLL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\TaiKhoanBLL.cs",
+              "RelativeToolTip": "BLL\\TaiKhoanBLL.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:46:55.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TourDAL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\TourDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\TourDAL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\TourDAL.cs",
+              "RelativeToolTip": "DAL\\TourDAL.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwBAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:46:09.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TourBLL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\TourBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\TourBLL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\TourBLL.cs",
+              "RelativeToolTip": "BLL\\TourBLL.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAALIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T15:34:32.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ThemDonDatTour.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemDonDatTour.cs",
+              "RelativeDocumentMoniker": "GUI\\ThemDonDatTour.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemDonDatTour.cs [Design]",
+              "RelativeToolTip": "GUI\\ThemDonDatTour.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T11:21:53.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuanLiDonDatTour.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiDonDatTour.cs",
+              "RelativeDocumentMoniker": "GUI\\QuanLiDonDatTour.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiDonDatTour.cs",
+              "RelativeToolTip": "GUI\\QuanLiDonDatTour.cs",
+              "ViewState": "AQIAAHEAAAAAAAAAAAAMwHsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T00:08:29.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuanLiDonDatTour.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiDonDatTour.cs",
+              "RelativeDocumentMoniker": "GUI\\QuanLiDonDatTour.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiDonDatTour.cs [Design]",
+              "RelativeToolTip": "GUI\\QuanLiDonDatTour.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T11:22:08.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "QuanLiLichTrinh.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiLichTrinh.cs",
+              "RelativeDocumentMoniker": "GUI\\QuanLiLichTrinh.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiLichTrinh.cs [Design]",
+              "RelativeToolTip": "GUI\\QuanLiLichTrinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T08:55:36.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TaiKhoanDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\TaiKhoanDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\TaiKhoanDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\TaiKhoanDTO.cs",
+              "RelativeToolTip": "DTO\\TaiKhoanDTO.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAqwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:04:06.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "QuyenDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\QuyenDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\QuyenDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\QuyenDTO.cs",
+              "RelativeToolTip": "DTO\\QuyenDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:03:48.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "QuanLiTourDL.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiTourDL.cs",
+              "RelativeDocumentMoniker": "GUI\\QuanLiTourDL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiTourDL.cs [Design]",
+              "RelativeToolTip": "GUI\\QuanLiTourDL.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T13:08:58.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TourDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\TourDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\TourDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\TourDTO.cs",
+              "RelativeToolTip": "DTO\\TourDTO.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAqwCcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T14:32:03.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "KhachHangDAL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\KhachHangDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\KhachHangDAL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\KhachHangDAL.cs",
+              "RelativeToolTip": "DAL\\KhachHangDAL.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAqwDcAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:45:58.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QuanLiTourDL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiTourDL.cs",
+              "RelativeDocumentMoniker": "GUI\\QuanLiTourDL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiTourDL.cs",
+              "RelativeToolTip": "GUI\\QuanLiTourDL.cs",
+              "ViewState": "AQIAAI4AAAAAAAAAAAAQwJYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T15:31:53.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TaiKhoanDAL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\TaiKhoanDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\TaiKhoanDAL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\TaiKhoanDAL.cs",
+              "RelativeToolTip": "DAL\\TaiKhoanDAL.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:47:38.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "QuanLiKH.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiKH.cs",
+              "RelativeDocumentMoniker": "GUI\\QuanLiKH.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiKH.cs [Design]",
+              "RelativeToolTip": "GUI\\QuanLiKH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T08:26:56.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "QuanLiKH.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiKH.cs",
+              "RelativeDocumentMoniker": "GUI\\QuanLiKH.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\QuanLiKH.cs",
+              "RelativeToolTip": "GUI\\QuanLiKH.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAmwGoAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:46:22.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DonDatTourSearchDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\DonDatTourSearchDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\DonDatTourSearchDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\DonDatTourSearchDTO.cs",
+              "RelativeToolTip": "DTO\\DonDatTourSearchDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T08:55:47.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "KhachHangBLL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\KhachHangBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\KhachHangBLL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\KhachHangBLL.cs",
+              "RelativeToolTip": "BLL\\KhachHangBLL.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAowCEAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:27:34.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SuaTour.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaTour.cs",
+              "RelativeDocumentMoniker": "GUI\\SuaTour.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaTour.cs",
+              "RelativeToolTip": "GUI\\SuaTour.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAqwDYAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T07:24:38.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "NhanSuDAL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\NhanSuDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\NhanSuDAL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\NhanSuDAL.cs",
+              "RelativeToolTip": "DAL\\NhanSuDAL.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:47:35.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SuaKH.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaKH.cs",
+              "RelativeDocumentMoniker": "GUI\\SuaKH.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaKH.cs [Design]",
+              "RelativeToolTip": "GUI\\SuaKH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T08:55:34.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LichTrinhBLL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\LichTrinhBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\LichTrinhBLL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\LichTrinhBLL.cs",
+              "RelativeToolTip": "BLL\\LichTrinhBLL.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:55:34.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DangKi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangKi.cs",
+              "RelativeDocumentMoniker": "GUI\\DangKi.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangKi.cs [Design]",
+              "RelativeToolTip": "GUI\\DangKi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:16:46.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ThemKH.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemKH.cs",
+              "RelativeDocumentMoniker": "GUI\\ThemKH.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemKH.cs [Design]",
+              "RelativeToolTip": "GUI\\ThemKH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T09:10:51.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ThemKH.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemKH.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\ThemKH.Designer.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemKH.Designer.cs",
+              "RelativeToolTip": "GUI\\ThemKH.Designer.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAIwKEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T09:10:59.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ThemKH.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemKH.cs",
+              "RelativeDocumentMoniker": "GUI\\ThemKH.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemKH.cs",
+              "RelativeToolTip": "GUI\\ThemKH.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwCMAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T09:14:32.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SuaKH.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaKH.cs",
+              "RelativeDocumentMoniker": "GUI\\SuaKH.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaKH.cs",
+              "RelativeToolTip": "GUI\\SuaKH.cs",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAwwGQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T08:36:01.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SuaKH.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaKH.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\SuaKH.Designer.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\SuaKH.Designer.cs",
+              "RelativeToolTip": "GUI\\SuaKH.Designer.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAmwLQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T08:32:48.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "KhachHangDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\KhachHangDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\KhachHangDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\KhachHangDTO.cs",
+              "RelativeToolTip": "DTO\\KhachHangDTO.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAmwBgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:03:52.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\packages.config",
+              "RelativeDocumentMoniker": "DTO\\packages.config",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\packages.config",
+              "RelativeToolTip": "DTO\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-20T15:15:27.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "NhanSuDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\NhanSuDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\NhanSuDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\NhanSuDTO.cs",
+              "RelativeToolTip": "DTO\\NhanSuDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T15:15:26.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "TaiKhoan_QuyenDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\TaiKhoan_QuyenDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\TaiKhoan_QuyenDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\TaiKhoan_QuyenDTO.cs",
+              "RelativeToolTip": "DTO\\TaiKhoan_QuyenDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:03:49.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DangKi.resx",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangKi.resx",
+              "RelativeDocumentMoniker": "GUI\\DangKi.resx",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangKi.resx",
+              "RelativeToolTip": "GUI\\DangKi.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-20T07:29:05.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "LichTrinhDAL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\LichTrinhDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\LichTrinhDAL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\LichTrinhDAL.cs",
+              "RelativeToolTip": "DAL\\LichTrinhDAL.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:47:26.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangNhap.cs [Design]",
+              "RelativeToolTip": "GUI\\DangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:15:55.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DbConnectionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\DbConnectionHelper.cs",
+              "RelativeDocumentMoniker": "DAL\\DbConnectionHelper.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DAL\\DbConnectionHelper.cs",
+              "RelativeToolTip": "DAL\\DbConnectionHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:47:15.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "NhanSuBLL.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\NhanSuBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\NhanSuBLL.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\NhanSuBLL.cs",
+              "RelativeToolTip": "BLL\\NhanSuBLL.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:46:59.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangNhap.cs",
+              "RelativeToolTip": "GUI\\DangNhap.cs",
+              "ViewState": "AQIAAIgAAAAAAAAAAAAAAJUAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:39:44.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DangKi.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangKi.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\DangKi.Designer.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangKi.Designer.cs",
+              "RelativeToolTip": "GUI\\DangKi.Designer.cs",
+              "ViewState": "AQIAAIIAAAAAAAAAAAAAAFoBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:17:00.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DangKi.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangKi.cs",
+              "RelativeDocumentMoniker": "GUI\\DangKi.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangKi.cs",
+              "RelativeToolTip": "GUI\\DangKi.cs",
+              "ViewState": "AQIAAGIAAAAAAAAAAAAAAHAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:21:09.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DangNhap.resx",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangNhap.resx",
+              "RelativeDocumentMoniker": "GUI\\DangNhap.resx",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangNhap.resx",
+              "RelativeToolTip": "GUI\\DangNhap.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-20T07:17:19.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DangNhap.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangNhap.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\DangNhap.Designer.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\DangNhap.Designer.cs",
+              "RelativeToolTip": "GUI\\DangNhap.Designer.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAkwDoBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:16:13.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ThemLichTrinh.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemLichTrinh.cs",
+              "RelativeDocumentMoniker": "GUI\\ThemLichTrinh.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\ThemLichTrinh.cs [Design]",
+              "RelativeToolTip": "GUI\\ThemLichTrinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:04:12.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LichTrinhDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\LichTrinhDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\LichTrinhDTO.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\DTO\\LichTrinhDTO.cs",
+              "RelativeToolTip": "DTO\\LichTrinhDTO.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAqwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T07:04:03.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\packages.config",
+              "RelativeDocumentMoniker": "BLL\\packages.config",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\BLL\\packages.config",
+              "RelativeToolTip": "BLL\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-20T06:47:07.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\Program.cs",
+              "RelativeDocumentMoniker": "GUI\\Program.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\Program.cs",
+              "RelativeToolTip": "GUI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T06:46:52.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Menu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\Menu.cs",
+              "RelativeDocumentMoniker": "GUI\\Menu.cs",
+              "ToolTip": "C:\\Users\\lpn31\\Computer\\HKII-N\u0102M 3\\NET\\net_gk\\.NET_Midterm\\QuanLiTour\\GUI\\Menu.cs [Design]",
+              "RelativeToolTip": "GUI\\Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T08:55:37.658Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

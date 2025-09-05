@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\liem8\\Downloads\\QuanLiTour\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|c:\\users\\liem8\\downloads\\quanlitour\\dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|c:\\users\\liem8\\downloads\\quanlitour\\dal\\tourdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0132E540-018A-42BF-A96F-C3C194A2A238}|DAL\\DAL.csproj|solutionrelative:dal\\tourdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|c:\\users\\liem8\\downloads\\quanlitour\\gui\\quanlikh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEBD6C38-9426-48F6-94BE-D1CD9A78A491}|GUI\\GUI.csproj|solutionrelative:gui\\quanlikh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 43,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuanLiKH.cs",
+              "DocumentMoniker": "C:\\Users\\liem8\\Downloads\\QuanLiTour\\GUI\\QuanLiKH.cs",
+              "RelativeDocumentMoniker": "GUI\\QuanLiKH.cs",
+              "ToolTip": "C:\\Users\\liem8\\Downloads\\QuanLiTour\\GUI\\QuanLiKH.cs",
+              "RelativeToolTip": "GUI\\QuanLiKH.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAEwFkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:46:22.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TourDAL.cs",
+              "DocumentMoniker": "C:\\Users\\liem8\\Downloads\\QuanLiTour\\DAL\\TourDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\TourDAL.cs",
+              "ToolTip": "C:\\Users\\liem8\\Downloads\\QuanLiTour\\DAL\\TourDAL.cs",
+              "RelativeToolTip": "DAL\\TourDAL.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAA6wFkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:46:09.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KhachHangDAL.cs",
+              "DocumentMoniker": "C:\\Users\\liem8\\Downloads\\QuanLiTour\\DAL\\KhachHangDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\KhachHangDAL.cs",
+              "ToolTip": "C:\\Users\\liem8\\Downloads\\QuanLiTour\\DAL\\KhachHangDAL.cs",
+              "RelativeToolTip": "DAL\\KhachHangDAL.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAUwJkAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:45:58.719Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

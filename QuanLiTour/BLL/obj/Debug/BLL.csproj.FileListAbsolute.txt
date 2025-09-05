@@ -1,0 +1,492 @@
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\BLL.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\BLL.pdb
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\DAL.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\DTO.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\DAL.pdb
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\DTO.pdb
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\obj\Debug\BLL.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\obj\Debug\BLL.pdb
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\ClosedXML.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.barcodes.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.commons.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.forms.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.io.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.kernel.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.layout.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.pdfa.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.pdfua.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.sign.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.svg.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\RBush.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Buffers.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Memory.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.ValueTuple.dll
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\ClosedXML.pdb
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\ClosedXML.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.barcodes.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.commons.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.forms.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.io.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.kernel.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.layout.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.pdfa.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.pdfua.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.sign.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\itext.svg.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\RBush.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Buffers.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Memory.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\lpn31\Computer\GK_NET\QuanLiTour\BLL\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\BLL.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\BLL.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\ClosedXML.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\DAL.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\DTO.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.commons.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.forms.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.io.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.layout.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.sign.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.svg.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\RBush.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Memory.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\DAL.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\DTO.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\ClosedXML.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\ClosedXML.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.commons.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.forms.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.io.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.layout.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.sign.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\itext.svg.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\RBush.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Memory.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\obj\Debug\BLL.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\QuanLiTour\BLL\obj\Debug\BLL.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\BLL.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\BLL.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\ClosedXML.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\DAL.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\DTO.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.barcodes.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.commons.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.forms.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.io.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.kernel.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.layout.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.pdfa.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.pdfua.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.sign.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.svg.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\RBush.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Memory.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.ValueTuple.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\DAL.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\DTO.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\ClosedXML.pdb
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\ClosedXML.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.barcodes.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.commons.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.forms.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.io.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.kernel.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.layout.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.pdfa.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.pdfua.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.sign.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\itext.svg.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\RBush.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Memory.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\bin\Debug\System.ValueTuple.xml
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\obj\Debug\BLL.dll
+C:\Users\Admin\Desktop\.NET MIDTERM - TOUR MANAGEMENT APP\1 QuanLiTour\BLL\obj\Debug\BLL.pdb
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\BLL.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\BLL.pdb
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\ClosedXML.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\DAL.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\DTO.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.barcodes.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.commons.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.forms.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.io.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.kernel.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.layout.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.pdfa.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.pdfua.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.sign.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.svg.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\RBush.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Buffers.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Memory.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.ValueTuple.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\DAL.pdb
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\DTO.pdb
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\ClosedXML.pdb
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\ClosedXML.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.barcodes.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.commons.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.forms.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.io.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.kernel.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.layout.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.pdfa.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.pdfua.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.sign.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\itext.svg.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\RBush.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Buffers.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Memory.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\bin\Debug\System.ValueTuple.xml
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\obj\Debug\BLL.dll
+C:\Users\liem8\Downloads\1 QuanLiTour\BLL\obj\Debug\BLL.pdb
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\BLL.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\BLL.pdb
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\ClosedXML.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\DAL.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\DTO.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.barcodes.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.commons.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.forms.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.io.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.kernel.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.layout.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.pdfa.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.pdfua.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.sign.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.svg.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\RBush.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Buffers.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Memory.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.ValueTuple.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\DAL.pdb
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\DTO.pdb
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\ClosedXML.pdb
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\ClosedXML.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.barcodes.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.commons.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.forms.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.io.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.kernel.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.layout.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.pdfa.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.pdfua.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.sign.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\itext.svg.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\RBush.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Buffers.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Memory.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\bin\Debug\System.ValueTuple.xml
+C:\Users\liem8\Downloads\QuanLiTour\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\liem8\Downloads\QuanLiTour\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\liem8\Downloads\QuanLiTour\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\liem8\Downloads\QuanLiTour\BLL\obj\Debug\BLL.dll
+C:\Users\liem8\Downloads\QuanLiTour\BLL\obj\Debug\BLL.pdb
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\BLL.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\BLL.pdb
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\ClosedXML.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\DAL.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\DTO.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.barcodes.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.commons.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.forms.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.io.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.kernel.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.layout.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.pdfa.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.pdfua.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.sign.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.svg.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\RBush.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Buffers.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Memory.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.ValueTuple.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\DAL.pdb
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\DTO.pdb
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\ClosedXML.pdb
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\ClosedXML.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\ClosedXML.Parser.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\ExcelNumberFormat.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.barcodes.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.commons.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.forms.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.io.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.kernel.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.layout.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.pdfa.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.pdfua.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.sign.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.styledxmlparser.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\itext.svg.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\Newtonsoft.Json.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\RBush.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\SixLabors.Fonts.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Buffers.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Memory.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\bin\Debug\System.ValueTuple.xml
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\obj\Debug\BLL.dll
+C:\Users\lpn31\Computer\HKII-NĂM 3\NET\net_gk\.NET_Midterm\QuanLiTour\BLL\obj\Debug\BLL.pdb
